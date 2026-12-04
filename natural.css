@@ -4,3 +4,12 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 /* Keep the natural photograph quiet; avoid text crossing the leaves. */
 .scene-note{display:none}
+
+html:not([data-yijian-language="en"]) [data-yijian-lang="en"],
+html[data-yijian-language="en"] [data-yijian-lang="zh-Hant"] { display: none; }
+.yijian-language { flex: none; gap: .25rem !important; }
+.yijian-language button { min-width: 44px; min-height: 44px; font: inherit; color: inherit; background: transparent; border: 1px solid transparent; cursor: pointer; }
+.yijian-language button[aria-pressed="true"] { border-color: currentColor; border-radius: .4rem; font-weight: 700; }
+.yijian-language button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.reading-section > div { min-width: 0; overflow-wrap: anywhere; }
+.site-header nav { flex-wrap: wrap; }
